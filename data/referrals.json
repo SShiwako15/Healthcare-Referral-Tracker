@@ -1,0 +1,26 @@
+[
+  {
+    "referral_id": "DEMO-001",
+    "demo_patient_id": "EXAMPLE-101",
+    "source_clinic": "Demo Primary Care A",
+    "destination_service": "Physical Therapy",
+    "reason": null,
+    "status": "needs_information"
+  },
+  {
+    "referral_id": "DEMO-002",
+    "demo_patient_id": "EXAMPLE-102",
+    "source_clinic": "Demo Primary Care B",
+    "destination_service": "Dermatology",
+    "reason": "Initial consultation",
+    "status": "ready_to_schedule"
+  },
+  {
+    "referral_id": "DEMO-003",
+    "demo_patient_id": "EXAMPLE-103",
+    "source_clinic": "Demo Primary Care A",
+    "destination_service": "Ophthalmology",
+    "reason": "Initial consultation",
+    "status": "scheduled"
+  }
+]
